@@ -25,7 +25,7 @@ export default function Login() {
 
   return (
     <form onSubmit={handleSubmit} className="mx-auto max-w-sm space-y-4">
-      <h1 className="text-2xl font-bold">ログイン（直接版）</h1>
+      <h1 className="text-2xl font-bold">ログイン</h1>
       <label className="block">名前
         <input required value={name} onChange={(e) => setName(e.target.value)} className={input} />
       </label>
