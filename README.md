@@ -5,8 +5,6 @@ Tech Share
 フロントエンド: https://（VercelのURL）
 API（json-server）: https://tech-share-app-k8t7.onrender.com/articles
 
-API側は無料プランのため、しばらくアクセスがないと停止します。初回の表示に1分ほどかかることがあります。
-
 主な機能
 機能	内容
 記事一覧	3列×3段のカード表示、ページネーション、新しい順の並び替え
