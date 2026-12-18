@@ -28,6 +28,7 @@ export default function Home() {
 
   return (
     <>
+       <h2>検索テスト</h2>
       <input
         type="search"
         aria-label="記事を検索"
