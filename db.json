@@ -90,13 +90,6 @@
       "author": "testuser01",
       "createdAt": "2026-12-17T04:34:08.291Z",
       "id": "spW8aHNGyb0"
-    },
-    {
-      "title": "テスト投稿３",
-      "content": "この投稿はテスト投稿です。３！",
-      "author": "testuser01",
-      "createdAt": "2026-12-17T04:46:36.896Z",
-      "id": "V83kHCo2ggk"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
