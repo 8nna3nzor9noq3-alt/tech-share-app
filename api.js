@@ -1,0 +1,7 @@
+const BASE = 'http://localhost:3000/articles'
+
+export async function request(path = '', options) {
+  const res = await fetch(BASE + path, options)
+  if (!res.ok) throw new Error(`HTTP ${res.status}`)
+  return res.json()
+}

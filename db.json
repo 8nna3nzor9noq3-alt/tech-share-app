@@ -1,0 +1,103 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "Reactのコンポーネント設計入門",
+      "content": "## 概要\n\n画面を小さな部品に分けると、再利用しやすく保守も楽になります。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する   ",
+      "author": "testuser01",
+      "createdAt": "2026-09-03T10:15:00+09:00"
+    },
+    {
+      "id": "2",
+      "title": "useStateの基本",
+      "content": "## 概要\n\nuseStateは、コンポーネントの状態を管理するためのフックです。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser02",
+      "createdAt": "2026-09-12T14:30:00+09:00"
+    },
+    {
+      "id": "3",
+      "title": "useEffectでデータを取得する",
+      "content": "## 概要\n\n画面の表示後にAPIを呼び出す方法と、依存配列の役割を紹介します。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser03",
+      "createdAt": "2026-09-21T09:00:00+09:00"
+    },
+    {
+      "id": "4",
+      "title": "React Routerでページ遷移",
+      "content": "## 概要\n\nRoutesとRouteを使うと、URLに応じて画面を切り替えられます。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser01",
+      "createdAt": "2026-10-02T18:45:00+09:00"
+    },
+    {
+      "id": "5",
+      "title": "Tailwind CSSをViteに導入する",
+      "content": "## 概要\n\nプラグインを追加し、CSSで読み込むだけで使い始められます。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser02",
+      "createdAt": "2026-10-10T11:20:00+09:00"
+    },
+    {
+      "id": "6",
+      "title": "Atomic Designとは",
+      "content": "## 概要\n\nUIをAtoms、Moleculesなどの単位に分けて組み立てる考え方です。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する ",
+      "author": "testuser03",
+      "createdAt": "2026-10-19T16:05:00+09:00"
+    },
+    {
+      "id": "7",
+      "title": "Context APIで認証状態を共有",
+      "content": "## 概要\n\npropsを何段も渡さずに、ログイン中のユーザー情報を参照できます。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser01",
+      "createdAt": "2026-10-28T13:40:00+09:00"
+    },
+    {
+      "id": "8",
+      "title": "json-serverで簡易APIを作る",
+      "content": "## 概要\n\nJSONファイルを用意するだけで、REST APIを試せます。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser02",
+      "createdAt": "2026-11-05T10:00:00+09:00"
+    },
+    {
+      "id": "9",
+      "title": "fetchのエラー処理",
+      "content": "## 概要\n\nHTTPエラーは例外にならないため、res.okを確認しましょう。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser03",
+      "createdAt": "2026-11-14T20:10:00+09:00"
+    },
+    {
+      "id": "10",
+      "title": "Gitのブランチ運用の基本",
+      "content": "## 概要\n\n作業ごとにブランチを分けると、変更を安全に管理できます。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する\n('ω')",
+      "author": "testuser01",
+      "createdAt": "2026-11-23T08:50:00+09:00"
+    },
+    {
+      "id": "11",
+      "title": "Apache2の仮想ホスト設定",
+      "content": "## 概要\n\n1台のサーバーで複数のサイトを公開する方法を解説します。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser02",
+      "createdAt": "2026-12-04T15:25:00+09:00"
+    },
+    {
+      "id": "12",
+      "title": "XSS対策の基本",
+      "content": "## 概要\n\n利用者の入力は信用せず、HTMLとして直接埋め込まないようにします。\n\n## ポイント\n\n- **小さく**試して確認する\n- 公式ドキュメントも参照する",
+      "author": "testuser03",
+      "createdAt": "2026-12-13T12:00:00+09:00"
+    },
+    {
+      "title": "テスト投稿２",
+      "content": "この内容はテスト投稿です。２",
+      "author": "testuser01",
+      "createdAt": "2026-12-17T04:34:08.291Z",
+      "id": "spW8aHNGyb0"
+    },
+    {
+      "title": "テスト投稿３",
+      "content": "この投稿はテスト投稿です。３！",
+      "author": "testuser01",
+      "createdAt": "2026-12-17T04:46:36.896Z",
+      "id": "V83kHCo2ggk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

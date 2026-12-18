@@ -1,0 +1,78 @@
+各ページに共通するヘッダーを添付のイラストのように作って
+ログインした際に　”こんにちわ”〇〇”さん”　と表示が切り替わるようにして。
+コンテンツの中身はまだ作らなくていいです。
+cssはAtomic Designで
+・フォルダ構成は
+  src/components/atoms/
+  src/components/molecules/
+  src/components/organism/
+  src/components/templates/Layout.jsx
+  src/contexts/AuthContext.jsx
+  src/pages/Home.jsx
+  src/pages/Articles.jsx
+  src/pages/Editor.jsx
+  src/App.jsx
+
+〇src/contexts/AuthContext.jsx を作成する。
+ ・ログイン状態（user）を管理する。
+ ・login / logout 関数を提供する。
+〇src/components/templates/Layout.jsx を作成する。
+ ・ヘッダーを表示する。
+ ・ログイン状態によってボタンを切り替える。
+ ・<Outlet /> でページコンテンツを表示する。
+〇src/App.jsx にルーティングを設定する。
+
+（技術ナレッジ共有アプリ開発②（後編））
+＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+③
+記事一覧・詳細ページを実装
+・Home.jsx：APIから記事を全件取得して一覧表示する
+　3列3段のmap、ページネーション機能追加
+・Article.jsx：URLのIDをもとに記事を1件取得して詳細表示する
+・Markdown形式の本文を画面上で読みやすく表示する
+・ログイン中かつ投稿者本人のみ編集・削除ボタンを表示する
+・ src/pages/Home.jsx を作成する。
+・ APIから記事を全件取得する。
+ URL：http://localhost:3000/articles
+・ 取得した記事をカード形式で一覧表示する。
+ 表示する内容：タイトル・投稿者名・作成日・本文の冒頭
+・各カードをクリックすると詳細ページへ遷移するようにする。
+ 遷移先：/articles/:id
+・本文は Markdown 形式で表示する。（ReactMarkdown を使う）
+・ログイン中かつ投稿者本人のみ。「編集」「削除」ボタンを表示する。
+確認ダイアログを表示「OK」を押したらDELETE リクエストを送信、トップページに戻る
+
+＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊＊
+④
+記事エディタを実装してください
+作成と編集を1つのコンポーネントで兼ねる Editor.jsx を作成
+・タイトル入力欄と Markdown 本文エリアを持つフォームを作る
+・入力しながらリアルタイムでプレビューを表示する
+・新規作成時は POST、編集時は PATCH でAPIにデータを送る
+・URLに id があるかどうかで作成モード・編集モードを自動で切り替える
+・未ログイン時はトップページにリダイレクトする
+
+＠＠＠大まかな流れ＠＠＠
+1. src/pages/Editor.jsx を作成する。
+2. タイトルの入力欄を作る。
+3. 本文の入力欄（textarea）を作る。
+4. 画面を左右に分け、入力内容をリアルタイムでプレビュー表示する。（ReactMarkdown を使う）
+5. 「投稿する」ボタンで POST リクエストを送る。
+ URL：http://localhost:3000/articles
+ 送るデータ：title, content, author, createdAt
+6. 投稿後はトップページへ戻る。
+
+その他
+個別の記事を開いた際のデザインを、記事全体をカード状に表示するよう変更
+”postedBy”を”author”に変更
+db.jsonの”author”を”testuser01”から”testuser03”に変更
+
+
+
+
+
+
+
+
+
+
